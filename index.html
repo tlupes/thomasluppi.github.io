@@ -29,6 +29,9 @@
 		margin-right: auto;
 		margin-top: 175px;
 	}
+	.cards li + li {
+		margin-top: 0.4rem;
+	}
 	.head {
 		padding: 50px 50px 100px 50px;
 	}
@@ -37,6 +40,9 @@
 	}
 	table {
 	  border-collapse: collapse;
+	}
+	td[valign="top"] {
+	  vertical-align: top;
 	}
 	tr { 
 	  border: solid;
@@ -64,6 +70,13 @@
 		vertical-align:top;
 	}
 
+	.meImg {
+		position: absolute;
+		z-index: 1000;
+		top: 50px;
+		right: 50px;
+	}
+
 	@media only screen and (min-width: 1300px) {
 		.sidePanel {
 			position: fixed;
@@ -71,6 +84,9 @@
 			top: 262px;
 		}
 		.backImg {
+			position: fixed;
+		}
+		.meImg {
 			position: fixed;
 		}
 	}
@@ -94,10 +110,10 @@
 </head>
 
 <body style="background-color: whitesmoke;">
+	<div class="right meImg">
+		<img class="circle materialboxed" src="me-alone.png" width="96">
+	</div>
 	<div class="head white-text backImg teal lighten-2" height="200">
-		<div class="right meImg">
-			<img class="circle materialboxed" src="me-alone.png" width="96">
-		</div>
 		<h2 class="name">Thomas A. Luppi</h2>
 	</div>
 	<div class="head white-text backImg" height="200" style="right:initial;">
@@ -118,7 +134,7 @@
 			<div class="card">
 				<div class="card-content">
 					<p>
-						<img src="GitHub-Mark.png" class="infoIcon"> </i><a href="https://github.com/tlupes">Github</a>
+						<img src="GitHub-Mark.png" class="infoIcon"> </i><a href="https://github.com/tlupes">GitHub</a>
 					</p>
 					<p>
 						<img src="linkedin.png" class="infoIcon"> </i><a href="https://www.linkedin.com/pub/thomas-luppi/89/500/b6b">LinkedIn</a>
@@ -128,82 +144,110 @@
 		</div>
 		<div class="card">
 			<div class="card-content black-text">
-				<span class="card-title black-text">Education</span>
-				<table border="0" cellspacing="0" cellpadding="0" width="708">
-					<tbody>
-						<tr>
-							<td width="611" valign="top">
-								<p>
-									<strong>University of Notre Dame, Notre Dame IN</strong>
-								</p>
-								<i> 
-										Bachelor of Science in Computer Engineering
-								</i>
-							</td>
-							<td width="97" valign="top">
-								<p>
-									May 2016
-								</p>
-								<p>
-									
-								</p>
-							</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-		</div>
-		<div class="card">
-			<div class="card-content black-text">
 				<span class="card-title black-text">Skills</span>
+				<p>
+					Platforms: .NET, Linux, Windows
 				</p>
 				<p>
-					Languages: C, C++, C#, PHP, Java, Javascript, Pearl, Python
+					Security: Certificate lifecycle management, service authentication, mutual TLS, post-quantum cryptography
 				</p>
 				<p>
-					Systems: Linux/Unix, Windows, Android, Wordpress, SQL Studio, MySQL
-				</p>
-				<p>
-					Programs: Visual Studio, Eclipse
+					Engineering: SDK design and rollout strategy, adoption tracking, CI/CD, automated testing, observability, AI-assisted development
 				</p>
 			</div>
 		</div>
 		<div class="card">
 			<div class="card-content black-text">
-				<span class="card-title black-text">Experience</span>
+				<span class="card-title black-text">Microsoft Experience</span>
 				<table border="0" cellspacing="0" cellpadding="0">
 					<tbody>
 						<tr>
 							<td width="607" valign="top">
-								<a href="http://microsoft.com">Microsoft</a>
-								<br/>
-								<em>Senior Software Engineer</em>
+								<em>Principal Software Engineer</em>
 								<ul>
 									<li>
-										Work in Microsoft Security to securely rotate credentials and track progress
+										Designed and built a secure-by-default certificate-management SDK. Led cross-platform integration and production adoption across Microsoft.
+									</li>
+									<li>
+										Built AI-assisted migration tools that update application code to use shared security libraries. Improved the tools through feedback from engineering teams.
+									</li>
+									<li>
+										Led authentication-library reliability fixes, addressing hidden failures in certificate validation, caching, and timeout handling.
 									</li>
 								</ul>
 							</td>
 							<td width="97" valign="top">
 								<p>
-									2016-Present
+									<time datetime="2026-03-01">Mar 2026</time> - Present
 								</p>
 							</td>
 						</tr>
 						<tr>
 							<td width="607" valign="top">
-								<a href="http://microsoft.com">Microsoft</a>
-								<br/>
+								<em>Senior Software Engineer</em>
+								<ul>
+									<li>
+										Integrated certificate validation into a shared authentication platform. Drove adoption across Microsoft through migration guidance and hands-on engineering support.
+									</li>
+									<li>
+										Fixed certificate-validation vulnerabilities and enforced trust boundaries between tenants and cloud environments.
+									</li>
+									<li>
+										Built reusable deployment pipelines for credential-rotation jobs, replacing manual releases with automated deployment and faster rollback.
+									</li>
+								</ul>
+							</td>
+							<td width="97" valign="top">
+								<p>
+									<time datetime="2021-12-01">Dec 2021</time> - <time datetime="2026-02-28">Feb 2026</time>
+								</p>
+							</td>
+						</tr>
+						<tr>
+							<td width="607" valign="top">
+								<em>Software Engineer 2</em>
+								<ul>
+									<li>
+										Built shared secret-access libraries and an extensible credential-rotation framework. Helped engineering teams adopt automated secret management.
+									</li>
+									<li>
+										Modernized build and release infrastructure with automated compatibility checks and reusable packaging, making shared libraries safer to ship.
+									</li>
+									<li>
+										Improved shared test environments with automated provisioning, incremental deployments, and resource management.
+									</li>
+								</ul>
+							</td>
+							<td width="97" valign="top">
+								<p>
+									<time datetime="2018-09-01">Sep 2018</time> - <time datetime="2021-11-30">Nov 2021</time>
+								</p>
+							</td>
+						</tr>
+						<tr>
+							<td width="607" valign="top">
+								<em>Software Engineer</em>
+								<ul>
+									<li>
+										Developed and deployed infrastructure security monitoring, improving threat detection and reducing false alarms.
+									</li>
+									<li>
+										Built automated attack simulations to validate detection. Correlated test activity with alerts to reduce unnecessary incidents.
+									</li>
+								</ul>
+							</td>
+							<td width="97" valign="top">
+								<p>
+									<time datetime="2016-08-15">Aug 2016</time> - <time datetime="2018-08-31">Aug 2018</time>
+								</p>
+							</td>
+						</tr>
+						<tr>
+							<td width="607" valign="top">
 								<em>Software Intern</em>
 								<ul>
 									<li>
-										Worked with system that manages identify data for over four million organizations
-									</li>
-									<li>
-										Migrated a service role from own server architecture to Azure server
-									</li>
-									<li>
-										Added health monitoring to existing service
+										Contributed to an identity platform serving over four million organizations, migrating a component to cloud infrastructure and adding health monitoring.
 									</li>
 								</ul>
 							</td>
@@ -213,6 +257,15 @@
 								</p>
 							</td>
 						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div class="card">
+			<div class="card-content black-text">
+				<span class="card-title black-text">Other Experience</span>
+				<table border="0" cellspacing="0" cellpadding="0">
+					<tbody>
 						<tr>
 							<td width="607" valign="top">
 								<a href="http://Swoopin.net">Swoopin</a>
@@ -220,13 +273,10 @@
 								<em>CTO, Developer</em>
 								<ul>
 									<li>
-										Lead team of 7 to create iOS, Android, and Web application
+										Led a team of seven to build an application for iOS, Android, and the web.
 									</li>
 									<li>
-										Extensive work with backend (AWS) and android coding
-									</li>
-									<li>
-										Interfaced with investors, club leaders, and business owners to garner interest
+										Developed backend and Android features, and worked with investors and business partners.
 									</li>
 								</ul>
 							</td>
@@ -238,21 +288,15 @@
 						</tr>
 						<tr>
 							<td width="607" valign="top">
-								<a href="http://netquarry.com">Netquarry</a>
+								<a href="http://netquarry.com">NetQuarry</a>
 								<br/>
 								<em>Intern</em>
 								<ul>
 									<li>
-										Worked independently and on teams with full time staff to expand platform to make use of new sam.gov and Surveymonkey APIs
+										Built features and fixed bugs for a customer-facing procurement platform using PHP, C#, HTML, and SQL.
 									</li>
 									<li>
-										Fixed bugs in platform and implemented features
-									</li>
-									<li>
-										Direct work on customer facing website fedbidspeed.com
-									</li>
-									<li>
-										Extensive work with PHP, C#, HTML, and SQL Database
+										Integrated government procurement and survey APIs.
 									</li>
 								</ul>
 							</td>
@@ -264,15 +308,12 @@
 						</tr>
 						<tr>
 							<td width="607" valign="top">
-								<a href="https://sites.google.com/a/nd.edu/discoverlab/">DISCOVER lab, Notre Dame</a>
+								<a href="https://sites.google.com/a/nd.edu/discoverlab/">DISCOVER Lab, Notre Dame</a>
 								<br/>
 								<em>Researcher</em>
 								<ul>
 								<li>
-									Researched unmanned aerial quadcopter technology under Hai Lin
-								</li>
-								<li>
-									Programmed vision recognition which was used for positioning and navigation
+									Developed computer-vision software for quadcopter positioning and navigation.
 								</li>
 								</ul>
 							</td>
@@ -289,10 +330,7 @@
 								<em>Intern</em>
 								<ul>
 								<li>
-									Developed and lead Summer Science and Math Academy
-								</li>
-								<li>
-									Taught and mentored students aged 2-16
+									Developed and led a science and math program, teaching and mentoring students aged 2-16.
 								</li>
 								</ul>
 							</td>
@@ -304,27 +342,48 @@
 						</tr>
 						<tr>
 							<td>
-								First Robotics Team
+								FIRST Robotics Team
 								<br/>
 								<em>President, Mechanical and Programming Lead</em>
 								<ul>
 								<li>
-									Lead and mentored group of 30+ students
+									Led and mentored 30+ students in mechanical design and robot programming.
 								</li>
 								<li>
-									Designed, built, and programmed four robots that competed to play various games
-								</li>
-								<li>
-									Collaborated with local school to develop engineering programs
-								</li>
-								<li>
-									Co-created robotics team at local middle school
+									Designed, built, and programmed four competition robots, and helped launch robotics and engineering programs in local schools.
 								</li>
 								</ul>
 							</td>
 							<td width="97" valign="top">
 								<p>
 									2008 - 2012
+								</p>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<div class="card">
+			<div class="card-content black-text">
+				<span class="card-title black-text">Education</span>
+				<table border="0" cellspacing="0" cellpadding="0" width="708">
+					<tbody>
+						<tr>
+							<td width="611" valign="top">
+								<p>
+									<strong>University of Notre Dame, Notre Dame, IN</strong>
+								</p>
+								<i>
+										Bachelor of Science in Computer Engineering
+								</i>
+							</td>
+							<td width="97" valign="top">
+								<p>
+									May 2016
+								</p>
+								<p>
+
 								</p>
 							</td>
 						</tr>
